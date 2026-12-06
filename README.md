@@ -3,6 +3,7 @@
 Website warung Bakso Masjo (Sempu, Banyuwangi) dengan menu, harga, dan pemesanan WhatsApp.
 
 - **Domain:** https://baksomasjo.my.id/
+- **Status:** LIVE sejak 6 Des 2026 (GitHub Pages, custom domain + Enforce HTTPS aktif; DNS IndoWebsite ns01–ns04.indowebsite.net)
 - **WhatsApp pemesanan:** 085156809210 (`wa.me/6285156809210`)
 - **Alamat:** Jl. Raya Tegalyasan 4/4, Tegalarum, Sempu, Banyuwangi
 - **Jam buka:** Setiap hari 10.00–21.00 WIB
