@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baksomasjo.my.id/sitemap.xml

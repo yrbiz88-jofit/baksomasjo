@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bakso Masjo — Bakso Kasar Urat Sapi di Sempu, Banyuwangi</title>
+<meta name="description" content="Bakso Masjo di Tegalyasan, Sempu, Banyuwangi. Bakso kasar urat sapi, bakso beranak, mie ayam bakso mulai Rp10.000. Pesan mudah via WhatsApp 085156809210.">
+<link rel="canonical" href="https://baksomasjo.my.id/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Bakso Masjo">
+<meta property="og:title" content="Bakso Masjo — Bakso Kasar Urat Sapi di Sempu, Banyuwangi">
+<meta property="og:description" content="Bakso kasar urat sapi, bakso beranak, dan mie ayam bakso mulai Rp10.000. Pesan via WhatsApp 085156809210.">
+<meta property="og:url" content="https://baksomasjo.my.id/">
+<meta property="og:image" content="https://baksomasjo.my.id/assets/og-bakso-masjo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#B42318">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Bakso Masjo",
+  "url": "https://baksomasjo.my.id/",
+  "telephone": "+62-851-5680-9210",
+  "priceRange": "Rp2.000–Rp28.000",
+  "servesCuisine": ["Bakso", "Mie Ayam", "Masakan Indonesia"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Raya Tegalyasan 4/4, Tegalarum",
+    "addressLocality": "Sempu",
+    "addressRegion": "Banyuwangi, Jawa Timur",
+    "addressCountry": "ID"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "10:00",
+    "closes": "21:00"
+  },
+  "hasMenu": {
+    "@type": "Menu",
+    "hasMenuItem": [
+      {"@type":"MenuItem","name":"Bakso Kasar Masjo","offers":{"@type":"Offer","price":"12000","priceCurrency":"IDR"}},
+      {"@type":"MenuItem","name":"Bakso Beranak","offers":{"@type":"Offer","price":"18000","priceCurrency":"IDR"}},
+      {"@type":"MenuItem","name":"Mie Ayam Bakso","offers":{"@type":"Offer","price":"14000","priceCurrency":"IDR"}}
+    ]
+  }
+}
+</script>
+<style>
+:root{
+  --cream:#FFF8EE; --paper:#FFFDF8; --ink:#2B1A12; --muted:#7A5C4D;
+  --chili:#B42318; --chili-dark:#8F1B12; --mustard:#E8A33D; --leaf:#2E7D32;
+  --wa:#1FA855; --wa-dark:#178544; --line:#F0DEC9; --card:#FFFFFF;
+  --shadow:0 10px 30px rgba(90,45,10,.12); --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:var(--chili)}
+.wrap{width:min(1120px,92%);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.5rem 1rem;z-index:99}
+.skip:focus{left:0}
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,248,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.15rem}
+.logo-badge{width:42px;height:42px;border-radius:12px;background:var(--chili);display:grid;place-items:center;flex:none}
+.logo small{display:block;font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.nav-links{display:flex;gap:1.1rem;margin-left:auto}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
+.nav-links a:hover{color:var(--chili)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border:0;border-radius:999px;padding:.65rem 1.15rem;font-weight:700;font-size:.95rem;cursor:pointer;text-decoration:none;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-dark)}
+.btn-chili{background:var(--chili);color:#fff}
+.btn-chili:hover{background:var(--chili-dark)}
+.btn-ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--mustard)}
+.btn svg{flex:none}
+@media(max-width:760px){.nav-links{display:none}.nav .btn{margin-left:auto}}
+/* Hero */
+.hero{padding:2.2rem 0 1.6rem;background:radial-gradient(900px 420px at 85% -10%,#FFE3B3 0%,transparent 60%),radial-gradient(700px 380px at -10% 10%,#FFD9D2 0%,transparent 55%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;font-size:.82rem;font-weight:700;color:var(--chili-dark)}
+.dot{width:9px;height:9px;border-radius:50%;background:#B9A08D}
+.dot.open{background:var(--wa);box-shadow:0 0 0 4px rgba(31,168,85,.18)}
+h1{font-size:clamp(2rem,5.2vw,3.3rem);line-height:1.08;margin:.8rem 0 .6rem;letter-spacing:-.02em}
+h1 .hl{color:var(--chili)}
+.lead{font-size:1.08rem;color:#4A3428;max-width:34rem;margin:0 0 1.1rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.1rem}
+.hero-points{display:flex;flex-wrap:wrap;gap:.5rem}
+.hero-points span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;font-size:.86rem;font-weight:600}
+.hero-photo{position:relative}
+.hero-photo img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.price-tag{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:14px;padding:.55rem .9rem;box-shadow:var(--shadow)}
+.price-tag b{color:var(--chili);font-size:1.15rem}
+.price-tag small{display:block;color:var(--muted);font-weight:600}
+/* Sections */
+section{padding:2.4rem 0}
+.sec-head{max-width:40rem;margin-bottom:1.4rem}
+.sec-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin:0 0 .4rem;letter-spacing:-.01em}
+.sec-head p{color:#5A4133;margin:0}
+.kicker{font-weight:800;color:var(--chili);text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;margin:0 0 .35rem}
+/* Unggulan */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 16px rgba(90,45,10,.07);display:flex;flex-direction:column}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.badge{align-self:flex-start;background:#FDECEA;color:var(--chili-dark);font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:.2rem .6rem}
+.badge.green{background:#E7F4E8;color:var(--leaf)}
+.card h3{margin:0;font-size:1.15rem}
+.card p{margin:0;color:#5A4133;font-size:.94rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.5rem}
+.price{font-weight:800;font-size:1.1rem;color:var(--chili)}
+/* Menu */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;font-weight:700;cursor:pointer;font-size:.92rem}
+.tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+@media(max-width:760px){.menu-grid{grid-template-columns:1fr}}
+.menu-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;display:flex;gap:.8rem;align-items:flex-start}
+.menu-item .info{flex:1;min-width:0}
+.menu-item h3{margin:0;font-size:1rem}
+.menu-item p{margin:.15rem 0 0;color:#6B4E3E;font-size:.88rem}
+.menu-item .price{white-space:nowrap}
+.qty{display:flex;align-items:center;gap:.35rem;margin-top:.5rem}
+.qty button{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-size:1.05rem;font-weight:800;cursor:pointer;line-height:1}
+.qty button:hover{border-color:var(--chili);color:var(--chili)}
+.qty output{min-width:1.6rem;text-align:center;font-weight:800}
+.add-btn{margin-left:auto}
+.note{font-size:.88rem;color:var(--muted);margin-top:.9rem}
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.step .num{width:38px;height:38px;border-radius:50%;background:var(--mustard);color:#3A2403;font-weight:900;display:grid;place-items:center;margin-bottom:.6rem}
+.step h3{margin:0 0 .3rem}
+.step p{margin:0;color:#5A4133;font-size:.94rem}
+/* Lokasi */
+.loc-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.2rem;align-items:stretch}
+@media(max-width:860px){.loc-grid{grid-template-columns:1fr}}
+.loc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.loc-card h3{margin-top:0}
+.loc-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.loc-list li{display:flex;gap:.7rem;align-items:flex-start}
+.loc-list svg{flex:none;margin-top:.15rem}
+.loc-list b{display:block}
+.loc-photo img{border-radius:var(--radius);height:100%;min-height:260px;object-fit:cover;width:100%;box-shadow:var(--shadow)}
+/* Galeri */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
+@media(max-width:860px){.gallery{grid-template-columns:repeat(2,1fr)}}
+.gallery figure{margin:0}
+.gallery img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.gallery figcaption{font-size:.84rem;color:var(--muted);margin-top:.35rem;font-weight:600}
+/* FAQ */
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.05rem;margin-bottom:.6rem}
+summary{font-weight:700;cursor:pointer}
+details p{margin:.5rem 0 0;color:#5A4133}
+/* CTA */
+.cta{background:var(--ink);color:#FFF3E2;border-radius:24px;padding:1.8rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+.cta h2{margin:0 0 .3rem;color:#fff}
+.cta p{margin:0;color:#E8D5BE}
+footer{border-top:1px solid var(--line);padding:1.6rem 0 6.5rem;color:var(--muted);font-size:.92rem}
+footer .cols{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between}
+footer b{color:var(--ink)}
+/* Cart */
+.cart-bar{position:fixed;left:50%;transform:translate(-50%,140%);bottom:16px;z-index:60;width:min(560px,92%);background:var(--ink);color:#fff;border-radius:16px;padding:.8rem 1rem;display:flex;align-items:center;gap:.8rem;box-shadow:0 16px 40px rgba(0,0,0,.3);transition:transform .25s ease}
+.cart-bar.show{transform:translate(-50%,0)}
+.cart-bar .sum{flex:1}
+.cart-bar .sum b{display:block;font-size:1.05rem}
+.cart-bar .sum small{color:#E8D5BE}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:59;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+dialog{border:0;border-radius:20px;padding:0;width:min(560px,94%);max-height:88vh;overflow:auto}
+dialog::backdrop{background:rgba(30,15,5,.55)}
+.sheet{padding:1.3rem}
+.sheet h2{margin:0 0 .2rem}
+.sheet .sub{color:var(--muted);margin:0 0 1rem;font-size:.92rem}
+.cart-lines{display:grid;gap:.5rem;margin-bottom:1rem}
+.cart-line{display:flex;justify-content:space-between;gap:.8rem;border-bottom:1px dashed var(--line);padding-bottom:.45rem;font-size:.95rem}
+.cart-line .qty{margin-top:0}
+.total-row{display:flex;justify-content:space-between;font-size:1.1rem;font-weight:900;margin:.6rem 0 1rem}
+label.f{display:block;font-weight:700;font-size:.9rem;margin:.8rem 0 .3rem}
+input[type=text],textarea,select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:.65rem .8rem;font:inherit;background:#fff}
+fieldset{border:1.5px solid var(--line);border-radius:12px;padding:.7rem .9rem;margin:.8rem 0 0}
+legend{font-weight:700;font-size:.9rem;padding:0 .3rem}
+fieldset label{display:flex;gap:.5rem;align-items:center;padding:.3rem 0;font-weight:600}
+.sheet-actions{display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap}
+.sheet-actions .btn{flex:1;justify-content:center}
+.empty{color:var(--muted);text-align:center;padding:1rem 0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cart-bar{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#menu">Lewati ke menu</a>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#atas" aria-label="Bakso Masjo — ke atas">
+      <span class="logo-badge" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 11h18c0 4.4-3.6 8-9 8S3 15.4 3 11Z" fill="#fff"/><path d="M6 8.5c1.2-1.6 3-2.5 6-2.5s4.8.9 6 2.5" stroke="#FFD9A8" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="8" r="1.6" fill="#FFD9A8"/><circle cx="15" cy="8" r="1.6" fill="#FFD9A8"/></svg>
+      </span>
+      <span>Bakso Masjo<small>Sempu • Banyuwangi</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#unggulan">Unggulan</a>
+      <a href="#menu">Menu &amp; Harga</a>
+      <a href="#cara-pesan">Cara Pesan</a>
+      <a href="#lokasi">Lokasi</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/6285156809210?text=Halo%20Bakso%20Masjo%2C%20saya%20mau%20bertanya%20tentang%20menu." target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+      Pesan WA
+    </a>
+  </div>
+</header>
+
+<main id="atas">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" id="openDot"></span><span id="openText">Buka setiap hari 10.00–21.00 WIB</span></span>
+        <h1>Bakso Kasar <span class="hl">Masjo</span>, urat sapinya berasa!</h1>
+        <p class="lead">Semangkuk bakso kasar urat sapi dengan kuah kaldu gurih, mie &amp; bihun, plus sambal pedas nampol. Makan di tempat bisa, bungkus juga bisa — pesan cepat lewat WhatsApp.</p>
+        <div class="hero-cta">
+          <a class="btn btn-chili" href="#menu">Lihat Menu &amp; Harga</a>
+          <a class="btn btn-ghost" href="#lokasi">Lokasi Warung</a>
+        </div>
+        <div class="hero-points">
+          <span>Daging sapi asli</span><span>Kuah kaldu segar</span><span>Mulai Rp10.000</span><span>Pesan via WhatsApp</span>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/bakso-kasar.jpg" alt="Semangkuk bakso kasar urat sapi Bakso Masjo dengan mie, bihun, dan kuah kaldu mengepul" width="1280" height="853" fetchpriority="high">
+        <div class="price-tag"><small>Bakso Kasar Masjo</small><b>Rp12.000</b></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="unggulan">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Menu Unggulan</p>
+        <h2>Yang paling dicari di Bakso Masjo</h2>
+        <p>Tiga menu favorit pelanggan. Tekan “+ Keranjang” lalu kirim pesanan lewat WhatsApp — tidak perlu antre lama.</p>
+      </div>
+      <div class="cards" id="featuredCards"></div>
+    </div>
+  </section>
+
+  <section id="menu" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Menu &amp; Harga</p>
+        <h2>Daftar menu lengkap</h2>
+        <p>Harga untuk makan di tempat dan bungkus sama. Pilih menu, atur jumlahnya, lalu kirim ke WhatsApp kami.</p>
+      </div>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Kategori menu"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="note">Level pedas bisa request: tidak pedas, sedang, atau pedas nampol. Tulis di catatan pesanan ya.</p>
+    </div>
+  </section>
+
+  <section id="cara-pesan">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Cara Pesan</p>
+        <h2>Pesan semudah chat</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><h3>Pilih menu</h3><p>Pilih bakso atau mie ayam favoritmu di daftar menu, atur jumlah porsinya.</p></div>
+        <div class="step"><div class="num">2</div><h3>Kirim via WhatsApp</h3><p>Tekan tombol keranjang, isi nama dan pilihan makan di tempat / bungkus / antar, lalu kirim. Pesananmu langsung masuk ke WhatsApp <b class="wa-num">085156809210</b>.</p></div>
+        <div class="step"><div class="num">3</div><h3>Konfirmasi &amp; nikmati</h3><p>Kami konfirmasi pesanan dan totalnya. Bayar di warung saat ambil atau makan di tempat.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lokasi" style="padding-top:.4rem">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Lokasi &amp; Jam Buka</p>
+        <h2>Mampir ke warung kami</h2>
+      </div>
+      <div class="loc-grid">
+        <div class="loc-card">
+          <h3>Bakso Masjo</h3>
+          <ul class="loc-list">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z" stroke="#B42318" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="#B42318"/></svg>
+              <span><b>Alamat</b>Jl. Raya Tegalyasan 4/4, Tegalarum, Sempu, Banyuwangi, Jawa Timur</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#B42318" stroke-width="1.8"/><path d="M12 7v5l3.5 2" stroke="#B42318" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <span><b>Jam buka</b>Setiap hari pukul 10.00–21.00 WIB</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+              <span><b>WhatsApp / Telepon</b><a href="https://wa.me/6285156809210" target="_blank" rel="noopener" class="wa-num">085156809210</a> — untuk pesan &amp; tanya menu</span>
+            </li>
+          </ul>
+          <div style="display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem">
+            <a class="btn btn-chili" href="https://www.google.com/maps/search/?api=1&query=Bakso+Masjo+Tegalyasan+Sempu+Banyuwangi" target="_blank" rel="noopener">Buka di Google Maps</a>
+            <a class="btn btn-wa" href="https://wa.me/6285156809210?text=Halo%20Bakso%20Masjo%2C%20saya%20mau%20pesan." target="_blank" rel="noopener">Chat WhatsApp</a>
+          </div>
+        </div>
+        <div class="loc-photo">
+          <img src="assets/suasana-warung.jpg" alt="Suasana warung bakso sederhana dengan gerobak dan panci kuah mengepul" width="1280" height="853" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:.2rem">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Galeri</p>
+        <h2>Lihat dulu, lapar kemudian</h2>
+      </div>
+      <div class="gallery">
+        <figure><img src="assets/bakso-kasar.jpg" alt="Bakso kasar urat sapi dibelah memperlihatkan serat daging" loading="lazy"><figcaption>Bakso Kasar Masjo</figcaption></figure>
+        <figure><img src="assets/bakso-beranak.jpg" alt="Bakso beranak dibelah berisi bakso kecil dan telur puyuh" loading="lazy"><figcaption>Bakso Beranak</figcaption></figure>
+        <figure><img src="assets/mie-ayam-bakso.jpg" alt="Mie ayam bakso dengan pangsit goreng dan kuah terpisah" loading="lazy"><figcaption>Mie Ayam Bakso</figcaption></figure>
+        <figure><img src="assets/suasana-warung.jpg" alt="Suasana santai menikmati bakso di warung" loading="lazy"><figcaption>Suasana warung</figcaption></figure>
+      </div>
+      <p class="note">Foto ilustrasi menu — sajian asli disiapkan segar setiap hari.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:.2rem">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Tanya Jawab</p>
+        <h2>Sering ditanyakan</h2>
+      </div>
+      <details><summary>Bisa pesan untuk acara atau pesanan banyak?</summary><p>Bisa. Untuk pesanan banyak (pengajian, arisan, kantor) silakan chat WhatsApp <b class="wa-num">085156809210</b> minimal H-1 agar kami siapkan dengan baik.</p></details>
+      <details><summary>Bisa request tidak pedas atau pedas sekali?</summary><p>Bisa banget. Tulis level pedasmu di catatan pesanan: tidak pedas, sedang, atau pedas nampol. Sambal juga bisa dipisah.</p></details>
+      <details><summary>Bayarnya bagaimana?</summary><p>Bayar di warung saat makan di tempat atau saat ambil bungkus. Untuk pesanan antar, total dan ongkir dikonfirmasi dulu lewat WhatsApp.</p></details>
+      <details><summary>Antar ke rumah bisa?</summary><p>Untuk area sekitar Sempu silakan tanya dulu lewat WhatsApp — sebutkan alamatmu, kami konfirmasi bisa antar atau ambil di warung.</p></details>
+    </div>
+  </section>
+
+  <section style="padding-top:.2rem">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Lapar? Bakso kasarnya sudah ngebul.</h2>
+          <p>Pesan sekarang, kami siapkan selagi hangat.</p>
+        </div>
+        <a class="btn btn-wa" href="https://wa.me/6285156809210?text=Halo%20Bakso%20Masjo%2C%20saya%20mau%20pesan%20bakso." target="_blank" rel="noopener" style="font-size:1rem;padding:.8rem 1.4rem">Pesan via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <b>Bakso Masjo</b><br>
+      Jl. Raya Tegalyasan 4/4, Tegalarum, Sempu, Banyuwangi<br>
+      Buka setiap hari 10.00–21.00 WIB
+    </div>
+    <div>
+      <b>Pesan &amp; tanya</b><br>
+      WhatsApp <a href="https://wa.me/6285156809210" target="_blank" rel="noopener" class="wa-num">085156809210</a><br>
+      <a href="https://baksomasjo.my.id/">baksomasjo.my.id</a>
+    </div>
+    <div>© <span id="year"></span> Bakso Masjo.<br>Terima kasih sudah mampir.</div>
+  </div>
+</footer>
+
+<div class="cart-bar" id="cartBar" aria-live="polite">
+  <div class="sum"><b id="cartTotal">Rp0</b><small id="cartCount">0 item</small></div>
+  <button class="btn btn-wa" id="openCart" type="button">Lihat Pesanan</button>
+</div>
+
+<a class="wa-float" href="https://wa.me/6285156809210?text=Halo%20Bakso%20Masjo%2C%20saya%20mau%20pesan." target="_blank" rel="noopener" aria-label="Chat WhatsApp Bakso Masjo">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+</a>
+
+<dialog id="cartDialog" aria-labelledby="cartTitle">
+  <div class="sheet">
+    <h2 id="cartTitle">Pesananmu</h2>
+    <p class="sub">Periksa lagi, lalu kirim ke WhatsApp Bakso Masjo (<span class="wa-num">085156809210</span>).</p>
+    <div class="cart-lines" id="cartLines"></div>
+    <div class="total-row"><span>Total</span><span id="sheetTotal">Rp0</span></div>
+    <label class="f" for="custName">Nama kamu</label>
+    <input type="text" id="custName" placeholder="Contoh: Budi" autocomplete="name">
+    <fieldset>
+      <legend>Pilihan pesanan</legend>
+      <label><input type="radio" name="mode" value="Makan di tempat" checked> Makan di tempat</label>
+      <label><input type="radio" name="mode" value="Bungkus, ambil di warung"> Bungkus, ambil di warung</label>
+      <label><input type="radio" name="mode" value="Minta diantar"> Minta diantar (konfirmasi alamat dulu)</label>
+    </fieldset>
+    <div id="addrWrap" hidden>
+      <label class="f" for="custAddr">Alamat antar</label>
+      <input type="text" id="custAddr" placeholder="Jalan, dusun, patokan rumah">
+    </div>
+    <label class="f" for="custNote">Catatan (level pedas, tanpa seledri, dll.)</label>
+    <textarea id="custNote" rows="2" placeholder="Contoh: pedas sedang, sambal dipisah"></textarea>
+    <div class="sheet-actions">
+      <button class="btn btn-ghost" id="closeCart" type="button">Kembali</button>
+      <button class="btn btn-wa" id="sendWa" type="button">Kirim via WhatsApp</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+"use strict";
+/* ===== DATA MENU — ubah harga di sini ===== */
+const WA_NUMBER = "6285156809210"; /* format internasional tanpa + */
+const WA_DISPLAY = "085156809210"; /* format tampil untuk pengunjung */
+function applyWaConfig(){
+  document.querySelectorAll('a[href*="wa.me/"]').forEach(a => {
+    a.href = a.href.replace(/wa\.me\/\d+/, "wa.me/" + WA_NUMBER);
+  });
+  document.querySelectorAll(".wa-num").forEach(el => { el.textContent = WA_DISPLAY; });
+}
+const MENU = [
+  {id:"bakso-kasar", cat:"Bakso", name:"Bakso Kasar Masjo", price:12000, desc:"Bakso urat kasar sapi + pentol kecil, mie, bihun, kuah kaldu gurih.", badge:"Terlaris", img:"assets/bakso-kasar.jpg", alt:"Bakso kasar urat sapi Bakso Masjo"},
+  {id:"bakso-halus", cat:"Bakso", name:"Bakso Halus", price:10000, desc:"Pentol halus lembut + mie, bihun, kuah kaldu sapi."},
+  {id:"bakso-campur", cat:"Bakso", name:"Bakso Campur Komplit", price:13000, desc:"Bakso kasar + halus, tahu bakso, siomay, mie & bihun."},
+  {id:"bakso-telur", cat:"Bakso", name:"Bakso Telur", price:13000, desc:"Bakso isi telur + pentol kecil, mie, kuah kaldu."},
+  {id:"bakso-mercon", cat:"Bakso", name:"Bakso Mercon", price:15000, desc:"Bakso isi daging cincang & cabai. Pedas nampol!", badge:"Pedas"},
+  {id:"bakso-beranak", cat:"Bakso", name:"Bakso Beranak", price:18000, desc:"Bakso besar isi pentol kecil & telur puyuh. Dibelah, isinya melimpah.", badge:"Favorit", img:"assets/bakso-beranak.jpg", alt:"Bakso beranak berisi bakso kecil dan telur puyuh"},
+  {id:"bakso-jumbo", cat:"Bakso", name:"Bakso Jumbo Kasar", price:20000, desc:"Bakso urat ukuran jumbo. Puas untuk yang lapar berat."},
+  {id:"bakso-iga", cat:"Bakso", name:"Bakso Iga", price:20000, desc:"Bakso dengan iga sapi empuk + kuah kaldu gurih."},
+  {id:"mie-ayam", cat:"Mie Ayam", name:"Mie Ayam Biasa", price:10000, desc:"Mie kenyal, ayam kecap gurih, sawi & pangsit goreng."},
+  {id:"mie-ayam-bakso", cat:"Mie Ayam", name:"Mie Ayam Bakso", price:14000, desc:"Mie ayam + bakso sapi, kuah kaldu terpisah.", badge:"Terlaris", img:"assets/mie-ayam-bakso.jpg", alt:"Mie ayam bakso dengan pangsit goreng"},
+  {id:"mie-ayam-ceker", cat:"Mie Ayam", name:"Mie Ayam Ceker", price:14000, desc:"Mie ayam + ceker empuk bumbu kecap."},
+  {id:"mie-ayam-komplit", cat:"Mie Ayam", name:"Mie Ayam Komplit", price:17000, desc:"Mie ayam + bakso + ceker + pangsit. Paling lengkap."},
+  {id:"paket-1", cat:"Paket Hemat", name:"Paket Masjo 1", price:15000, desc:"Bakso Kasar Masjo + Es Teh. Hemat Rp1.000.", badge:"Hemat"},
+  {id:"paket-2", cat:"Paket Hemat", name:"Paket Masjo 2", price:17000, desc:"Mie Ayam Bakso + Es Teh. Hemat Rp1.000.", badge:"Hemat"},
+  {id:"paket-berdua", cat:"Paket Hemat", name:"Paket Berdua", price:28000, desc:"2 Bakso Kasar Masjo + 2 Es Teh. Hemat Rp4.000.", badge:"Hemat"},
+  {id:"pentol-kasar", cat:"Tambahan", name:"Pentol Kasar (satuan)", price:4000, desc:"Tambah pentol urat kasar."},
+  {id:"pentol-halus", cat:"Tambahan", name:"Pentol Halus (satuan)", price:2000, desc:"Tambah pentol halus."},
+  {id:"tahu-bakso", cat:"Tambahan", name:"Tahu Bakso", price:2000, desc:"Tahu isi adonan bakso."},
+  {id:"siomay", cat:"Tambahan", name:"Siomay", price:2000, desc:"Siomay kukus gurih."},
+  {id:"pangsit", cat:"Tambahan", name:"Pangsit Goreng", price:2000, desc:"Pangsit goreng renyah."},
+  {id:"lontong", cat:"Tambahan", name:"Lontong", price:2000, desc:"Lontong pulen."},
+  {id:"kerupuk", cat:"Tambahan", name:"Kerupuk", price:2000, desc:"Kerupuk renyah pendamping bakso."},
+  {id:"es-teh", cat:"Minuman", name:"Es Teh", price:4000, desc:"Teh manis dingin menyegarkan."},
+  {id:"es-jeruk", cat:"Minuman", name:"Es Jeruk", price:5000, desc:"Jeruk peras segar."},
+  {id:"air-mineral", cat:"Minuman", name:"Air Mineral", price:4000, desc:"Air mineral botol."},
+  {id:"kopi", cat:"Minuman", name:"Kopi Hitam", price:5000, desc:"Kopi hitam panas."}
+];
+const FEATURED = ["bakso-kasar","bakso-beranak","mie-ayam-bakso"];
+const CATS = ["Semua","Bakso","Mie Ayam","Paket Hemat","Tambahan","Minuman"];
+const fmt = n => "Rp" + n.toLocaleString("id-ID");
+const byId = id => MENU.find(m => m.id === id);
+const cart = new Map();
+let activeCat = "Semua";
+
+function qtyOf(id){ return cart.get(id) || 0; }
+function setQty(id, q){
+  if(q <= 0) cart.delete(id); else cart.set(id, Math.min(q, 99));
+  renderMenu(); renderCartBar(); renderCartLines();
+}
+function cartTotals(){
+  let items = 0, total = 0;
+  cart.forEach((q, id) => { items += q; total += q * byId(id).price; });
+  return {items, total};
+}
+function qtyControl(id){
+  const q = qtyOf(id);
+  if(q === 0) return '<button class="btn btn-chili add-btn" type="button" data-add="'+id+'">+ Keranjang</button>';
+  return '<div class="qty"><button type="button" data-dec="'+id+'" aria-label="Kurangi">−</button><output>'+q+'</output><button type="button" data-inc="'+id+'" aria-label="Tambah">+</button></div>';
+}
+function renderFeatured(){
+  document.getElementById("featuredCards").innerHTML = FEATURED.map(id => {
+    const m = byId(id);
+    return '<article class="card"><img src="'+m.img+'" alt="'+m.alt+'" loading="lazy" width="1280" height="853">'
+      + '<div class="card-body">' + (m.badge ? '<span class="badge">'+m.badge+'</span>' : '')
+      + '<h3>'+m.name+'</h3><p>'+m.desc+'</p>'
+      + '<div class="card-foot"><span class="price">'+fmt(m.price)+'</span>' + qtyControl(id) + '</div></div></article>';
+  }).join("");
+}
+function renderTabs(){
+  document.getElementById("tabs").innerHTML = CATS.map(c =>
+    '<button class="tab'+(c===activeCat?' active':'')+'" type="button" role="tab" aria-selected="'+(c===activeCat)+'" data-cat="'+c+'">'+c+'</button>'
+  ).join("");
+}
+function renderMenu(){
+  renderTabs(); renderFeatured();
+  const list = MENU.filter(m => activeCat === "Semua" || m.cat === activeCat);
+  document.getElementById("menuGrid").innerHTML = list.map(m =>
+    '<div class="menu-item"><div class="info"><h3>'+m.name+'</h3><p>'+m.desc+'</p>' + qtyControl(m.id) + '</div><span class="price">'+fmt(m.price)+'</span></div>'
+  ).join("");
+}
+function renderCartBar(){
+  const t = cartTotals();
+  document.getElementById("cartTotal").textContent = fmt(t.total);
+  document.getElementById("cartCount").textContent = t.items + " item dipilih";
+  document.getElementById("cartBar").classList.toggle("show", t.items > 0);
+}
+function renderCartLines(){
+  const wrap = document.getElementById("cartLines");
+  if(cart.size === 0){ wrap.innerHTML = '<p class="empty">Keranjang masih kosong. Pilih menu dulu ya.</p>'; }
+  else{
+    wrap.innerHTML = [...cart.entries()].map(([id,q]) => {
+      const m = byId(id);
+      return '<div class="cart-line"><span><b>'+m.name+'</b><br><small>'+fmt(m.price)+' × '+q+'</small></span>'
+        + '<span style="text-align:right"><b>'+fmt(m.price*q)+'</b><br><span class="qty"><button type="button" data-dec="'+id+'" aria-label="Kurangi">−</button><output>'+q+'</output><button type="button" data-inc="'+id+'" aria-label="Tambah">+</button></span></span></div>';
+    }).join("");
+  }
+  document.getElementById("sheetTotal").textContent = fmt(cartTotals().total);
+}
+document.addEventListener("click", e => {
+  const add = e.target.closest("[data-add]"); if(add) setQty(add.dataset.add, 1);
+  const inc = e.target.closest("[data-inc]"); if(inc) setQty(inc.dataset.inc, qtyOf(inc.dataset.inc) + 1);
+  const dec = e.target.closest("[data-dec]"); if(dec) setQty(dec.dataset.dec, qtyOf(dec.dataset.dec) - 1);
+  const tab = e.target.closest("[data-cat]"); if(tab){ activeCat = tab.dataset.cat; renderMenu(); }
+});
+const dlg = document.getElementById("cartDialog");
+document.getElementById("openCart").addEventListener("click", () => { renderCartLines(); dlg.showModal(); });
+document.getElementById("closeCart").addEventListener("click", () => dlg.close());
+document.querySelectorAll('input[name="mode"]').forEach(r => r.addEventListener("change", () => {
+  document.getElementById("addrWrap").hidden = document.querySelector('input[name="mode"]:checked').value !== "Minta diantar";
+}));
+document.getElementById("sendWa").addEventListener("click", () => {
+  if(cart.size === 0){ alert("Keranjang masih kosong. Pilih menu dulu ya."); return; }
+  const name = document.getElementById("custName").value.trim();
+  const mode = document.querySelector('input[name="mode"]:checked').value;
+  const addr = document.getElementById("custAddr").value.trim();
+  const note = document.getElementById("custNote").value.trim();
+  const lines = [...cart.entries()].map(([id,q]) => { const m = byId(id); return "- " + q + "x " + m.name + " (" + fmt(m.price*q) + ")"; });
+  let msg = "Halo Bakso Masjo, saya mau pesan:\n" + lines.join("\n") + "\nTotal: " + fmt(cartTotals().total);
+  if(name) msg += "\nNama: " + name;
+  msg += "\nPilihan: " + mode;
+  if(mode === "Minta diantar" && addr) msg += "\nAlamat: " + addr;
+  if(note) msg += "\nCatatan: " + note;
+  msg += "\nTerima kasih.";
+  window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+});
+function updateOpenBadge(){
+  try{
+    const now = new Date(new Date().toLocaleString("en-US", {timeZone:"Asia/Jakarta"}));
+    const mins = now.getHours()*60 + now.getMinutes();
+    const open = mins >= 600 && mins < 1260;
+    document.getElementById("openDot").classList.toggle("open", open);
+    document.getElementById("openText").textContent = open ? "Buka sekarang • sampai 21.00 WIB" : "Buka setiap hari 10.00–21.00 WIB";
+  }catch(e){ /* abaikan */ }
+}
+document.getElementById("year").textContent = new Date().getFullYear();
+applyWaConfig(); renderMenu(); renderCartBar(); renderCartLines(); updateOpenBadge();
+setInterval(updateOpenBadge, 60000);
+</script>
+</body>
+</html>
